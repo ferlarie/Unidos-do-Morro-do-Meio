@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unidos do Morro do Meio</title>
+<link rel="icon" type="image/png" href="img/EscudoUnidos.png">
+<meta name="description" content="Site do Club de Regatas Vasco da Gama: jogos, destaques, elenco e títulos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,62..125,100..900&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- PRELOADER -->
+<div id="preloader" role="status" aria-label="Carregando">
+  <img class="pre-bg" src="img/herounidos3.png" alt="">
+  <img class="pre-crest" src="img/EscudoUnidos.png" alt="Escudo do Vasco" width="84" height="100">
+  <div class="pre-bar"><span id="preBar"></span></div>
+</div>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar">
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks" aria-label="Principal">
+    <a href="#inicio" class="active">Início</a>
+    <a href="#jogos">Jogos</a>
+    <a href="#destaques">Destaques</a>
+    <a href="#elenco">Elenco</a>
+    <a href="#titulos">Títulos</a>
+  </nav>
+  <a href="#inicio" class="nav-crest" aria-label="Vasco"><img src="img/escudovasco.webp" alt="Vasco" width="26" height="32"></a>
+  <div class="nav-right">
+    <a href="#torcedor" class="nav-club">Clube</a>
+<a href="https://www.facebook.com/siqueirai/" class="pill" data-link="instagram" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <img class="hero-img" src="img/hero.png" alt="Jogadores do Vasco comemorando" fetchpriority="high">
+  <p class="hero-meta reveal">Fundado em 13 de julho de 2005<br>Joinville - SC</p>
+  <h1 class="hero-title" aria-label="Unidos"><span>U</span><span>N</span><span>I</span><span>D</span><span>O</span><span>S</span></h1>
+  <p class="hero-sub">Unidos do Morro do Meio</p>
+  <a href="#jogos" class="next-card">
+    <small>Próxima partida</small>
+    <span class="nc-row">
+  <img class="nc-crest" src="img/EscudoUnidos.png" alt="Unidos" width="18" height="22">
+  <b>UNI</b>
+  <b>JUV</b>
+  <img class="nc-crest" src="img/Juventus.png" alt="Juventus" width="18" height="22">
+ 
+</span>
+  </a>
+</section>
+
+<!-- JOGOS -->
+<section id="jogos" class="matches">
+  <img class="matches-img" src="img/bola.png" alt="" loading="lazy">
+  <div class="match-head"><span id="mComp">Próxima partida · Segundona Sicoob 2026</span><span id="mWhen">--</span></div>
+  <div class="match-main">
+    <img class="club-crest" src="img/Juventus.png" alt="Escudo do Juventus" width="150" height="180">
+    <div class="abbr">JUV</div>
+    <div class="countdown" id="countdown">
+      <div><b id="cdD">00</b><small>dias</small></div>
+      <div><b id="cdH">00</b><small>horas</small></div>
+      <div><b id="cdM">00</b><small>min</small></div>
+      <div><b id="cdS">00</b><small>seg</small></div>
+    </div>
+    <div class="abbr">UNI</div>
+    <img class="club-crest" src="img/EscudoUnidos.png" alt="Escudo do Unidos" width="150" height="180">
+  </div>
+  <p class="match-venue" id="mVenue"></p>
+  <div class="match-actions">
+  <a class="btn" id="btnInstagram" data-link="instagram" href="https://www.instagram.com/unidosmorrodomeio/" target="_blank" rel="noopener">Instagram</a>    
+  <a class="btn" id="btnMap" data-link="mapa" href="https://maps.app.goo.gl/evhPYdfSjZPWhcLQ6" target="_blank" rel="noopener">Como chegar</a>
+  <a class="btn" id="btnFacebook" data-link="facebook" href="https://www.facebook.com/unidosmorrodomeio/" target="_blank" rel="noopener">Facebook</a>  
+</div>
+  <button class="news-strip" type="button" data-open="0">
+    <img src="img/destaque1.png" alt="" width="320" height="120" loading="lazy">
+    <span class="ns-text"><i>Notícia</i><strong>Unidos do Morro do Meio se despede da Segundona 2026 nas semifinais</strong></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </button>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="marquee">
+    <div class="group">
+      <span>VAI UNIDOS<img src="img/EscudoUnidos.png" alt=""><em>vamos juntos</em><img src="img/EscudoUnidos.png" alt=""></span>
+      <span>VAI UNIDOS<img src="img/EscudoUnidos.png" alt=""><em>vamos juntos</em><img src="img/EscudoUnidos.png" alt=""></span>
+      <span>VAI UNIDOS<img src="img/EscudoUnidos.png" alt=""><em>vamos juntos</em><img src="img/EscudoUnidos.png" alt=""></span>
+      <span>VAI UNIDOS<img src="img/EscudoUnidos.png" alt=""><em>vamos juntos</em><img src="img/EscudoUnidos.png" alt=""></span>
+    </div>
+  </div>
+</div>
+
+<!-- DESTAQUES -->
+<section id="destaques" class="highlights">
+  <div class="hl-intro">
+    <p class="eyebrow">Agora no Vasco</p>
+    <h2>Em<br>destaque</h2>
+    <p class="hint">Role para ver as 6 principais</p>
+    <div class="arrows"><button id="hlPrev" aria-label="Anterior">←</button><button id="hlNext" aria-label="Próxima">→</button></div>
+  </div>
+  <div class="hl-track" id="hlTrack" tabindex="0">
+    <button class="hl-card" data-tag="Segundona 2026" data-date="Dezembro de 2026">
+      <img src="img/destaque1.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Segundona 2026</span><strong>Unidos do Morro do Meio se despede da Segundona 2026 nas semifinais</strong><small>Novembro de 2026</small></span>
+      <span class="full" hidden>A caminhada chega ao fim, mas o orgulho de vestir essa camisa permanece.
+
+O Unidos do Morro do Meio encerrou sua participação na Segundona 2026 após a disputa das semifinais. Mesmo com a eliminação, a equipe deixa sua marca na competição, demonstrando dedicação, união e compromisso ao longo da temporada.
+
+Agradecemos a todos os atletas, comissão técnica, diretoria, torcedores e parceiros que estiveram ao nosso lado durante essa jornada. Cada apoio, cada incentivo e cada momento compartilhado fizeram parte dessa história.
+
+O resultado não foi o que desejávamos, mas seguimos de cabeça erguida, com a certeza de que o trabalho continua e que novos desafios virão.
+
+Mais que um time, somos uma família.
+
+Obrigado por fazer parte dessa caminhada. Seguimos juntos, Unidos!</span>
+    </button>
+    <button class="hl-card" data-tag="Decisão" data-date="2026">
+      <img src="img/destaque2.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Decisão</span><strong>Unidos enfrentará o União Timbé na semifinal</strong><small>Novembro de 2026</small></span>
+      <span class="full" hidden>Confronto decisivo será disputado em dois jogos, com a grande decisão em casa.
+
+O Unidos do Morro do Meio já tem seu adversário definido para a semifinal da Segundona 2026. A equipe enfrentará o União Timbé em um confronto decisivo que promete muita emoção na busca por uma vaga na grande final.
+
+A disputa terá início fora de casa, com o primeiro duelo sendo realizado no campo do adversário. Já o jogo de volta acontecerá diante da nossa torcida, no Morro do Meio, onde o Unidos contará com o apoio de sua família para buscar a classificação.
+
+É hora de união, entrega e determinação. Cada jogo será fundamental nessa caminhada, e juntos vamos em busca do nosso objetivo.
+
+Mais que um time, somos uma família!
+
+Contamos com o apoio de toda a nossa torcida!</span>
+    </button>
+    <button class="hl-card" data-tag="Elenco" data-date="2026">
+      <img src="img/destaque3.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Elenco</span><strong>Um elenco, um só objetivo!</strong><small>2026</small></span>
+      <span class="full" hidden>O elenco do Unidos do Morro do Meio na temporada 2026 é marcado pela união, dedicação e paixão pelo futebol. Com jogadores comprometidos dentro e fora de campo, o grupo representa a força e a identidade do nosso clube.
+
+Cada atleta tem sua importância nessa caminhada, contribuindo com talento, esforço e espírito de equipe. Mais do que um conjunto de jogadores, somos um grupo que compartilha o mesmo objetivo e veste essa camisa com orgulho.
+
+É essa união que nos fortalece a cada partida e nos mantém firmes na busca por grandes conquistas.
+
+Dentro de campo, guerreiros. Fora dele, uma família.</span>
+    </button>
+    <button class="hl-card" data-tag="Aniversário" data-date="2026">
+      <img src="img/destaque4.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Aniversário</span><strong>Unidos do Morro do Meio comemora 21 de história</strong><small>julho de 2026</small></span>
+      <span class="full" hidden>Há 21 anos, um grupo de amigos teve um sonho: criar um time, reunir pessoas e viver a paixão pelo futebol.
+O que começou como uma amizade dentro de campo se transformou em uma grande família, construída com união, dedicação e amor pelo Unidos do Morro do Meio.
+
+São 21 anos de histórias, conquistas, desafios e momentos que ficarão para sempre na memória de todos que fazem parte dessa caminhada.
+
+Celebramos não apenas um aniversário, mas a trajetória de um clube feito por pessoas que acreditaram e continuam acreditando nesse escudo. 
+
+Parabéns, Unidos do Morro do Meio!
+
+21 anos de orgulho, união e paixão pelo futebol. </span>
+    </button>
+    <button class="hl-card" data-tag="Camisa Unidos" data-date="2026">
+      <img src="img/destaque5.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Camisa Unidos</span><strong>Vista as cores do Unidos!</strong><small>2026</small></span>
+      <span class="full" hidden>Mostre seu amor pelo Unidos do Morro do Meio e faça parte dessa família também fora de campo. Nossa camisa representa muito mais que um uniforme: carrega nossa história, nossas cores e a paixão de todos que fazem parte do clube.
+
+Seja nas arquibancadas, nas ruas ou no dia a dia, vista essa paixão e fortaleça o nosso time.
+
+Adquira sua camisa e venha fazer parte dessa história!</span>
+    </button>
+
+    <button class="hl-card" data-tag="Patrocinadores" data-date="2025">
+      <img src="img/destaque6.png" alt="" loading="lazy">
+      <span class="txt"><span class="tag">Patrocinadores</span><strong>Patrocinadores e Apoiadores</strong><small>2026</small></span>
+      <span class="full" hidden> Nossos patrocinadores são parte fundamental da nossa história! 
+
+Mais do que apoiar uma equipe, vocês investem no esporte, fortalecem o futebol amador da nossa cidade e ajudam a transformar sonhos em realidade dentro e fora das quatro linhas. 
+
+Agradecemos pela confiança, parceria e por acreditarem no nosso projeto. Cada conquista também é de vocês! 
+
+Nosso muito obrigado a todos que vestem essa camisa junto com o Unidos! </span>
+    </button>
+  </div>
+</section>
+
+<!-- ELENCO -->
+<section id="elenco" class="squad">
+  <img class="squad-img" src="img/fundoelenco.png" alt="" loading="lazy">
+  <p class="eyebrow dark">Temporada 2026</p>
+  <h2 class="squad-title">Elenco</h2>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">Todos</button><button data-f="Goleiro">Goleiros</button><button data-f="Zagueiro">Zagueiros</button><button data-f="Lateral">Laterais</button><button data-f="Meio-campo">Meio-campo</button><button data-f="Atacante">Atacantes</button>
+  </div>
+  <div class="stage" id="stage">
+    <div class="big-name" id="pName"></div>
+    <div class="photo" id="pPhoto"></div>
+    <aside class="pcard">
+      <img src="img/escudo-vasco.png" alt="" width="28" height="34">
+      <small id="pPos"></small><h3 id="pNick"></h3>
+      <dl><div><dt>Camisa</dt><dd id="pNum"></dd></div><div><dt>Altura</dt><dd id="pH"></dd></div><div><dt>Idade</dt><dd id="pAge"></dd></div></dl>
+      <small>Cidade natal</small><p id="pCity"></p>
+    </aside>
+  </div>
+  <div class="pager"><button id="pPrev" aria-label="Jogador anterior">←</button><span><b id="pIdx">01</b> / <em id="pTot">00</em></span><button id="pNext" aria-label="Próximo jogador">→</button></div>
+  <!-- Cada jogador: edite os data-* e a imagem (PNG com fundo transparente) -->
+  <div class="thumbs" id="thumbs">
+    <button class="thumb" data-name="Fidélis" data-pos="Goleiro" data-num="1" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/Fidelis.png" alt="Colidio"><span>Fidélis</span></button>
+    <button class="thumb" data-name="Bini" data-pos="Meio-campo"data-role="Volante" data-num="2" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/Bini.png" alt="Thiago Mendes"><span>Bini</span></button>
+    <button class="thumb" style="--zoom:1.15;--y:-8%" data-name="Dadai" data-pos="Zagueiro" data-num="3" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/Dadai.png" alt="Dadai" style="--big:1.2"><span>Dadai</span></button>
+    <button class="thumb" data-name="Leonardo" data-pos="Zagueiro" data-num="4" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/LeoZagueiro.png" alt="Leonardo"><span>Leonardo</span></button>
+    <button class="thumb" data-name="Riquinho" data-pos="Meio-campo" data-role="Volante" data-num="5" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/riquinho.png" alt="Lescano"><span>Riquinho</span></button>
+    <button class="thumb" data-name="Alemão" data-pos="Lateral" data-role="Lateral Esquerdo" data-num="6" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/alemao.png" alt="Sosa"><span>Alemão</span></button>
+    <button class="thumb" style="--zoom:1.28;--y:-10%" data-name="Thiago" data-role="Meio Campo" data-pos="Volante" data-num="8" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/thiago.png" alt="Thiago" style="--big:1.2"><span>Thiago</span></button>
+    <button class="thumb" data-name="R. Pará" data-pos="Meio-campo" data-num="9" data-h="1,86" data-age="27" data-city="Cidade - Estado"><img src="img/jogadores/RodrigoPara.png" alt="Rodrigo Pará"><span>Rodrigo Pará</span></button>
+    <button class="thumb" style="--zoom:1.25;--y:-5%" data-name="Carlinhos" data-pos="Atacantes" data-num="10" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/carlinhos.png" alt="Carlinhos" style="--big:1.2"><span>Carlinhos</span></button>
+    <button class="thumb" data-name="Felypinho" data-pos="Meio-campo" data-role="Ponta Direita" data-num="11" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/felypinho.png" alt="Felypinho"><span>Felypinho</span></button>
+    <button class="thumb" data-name="Wagli" data-pos="Goleiro" data-num="12" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/wagli.png" alt="Wagli"><span>Wagli</span></button>
+    <button class="thumb" data-name="Bahia" data-pos="Zagueiro" data-num="13" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/bahia.png" alt="Bahia"><span>Bahia</span></button>
+    <button class="thumb" data-name="Cleber" data-pos="Atacantes" data-num="14" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/Cleber.png" alt="Cleber"><span>Cléber</span></button>
+    <button class="thumb" style="--zoom:1.25;--y:-20%" data-name="Ceará" data-pos="Zagueiro" data-num="15" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/Ceara.png" alt="Ceará" style="--big:1.2"><span>Ceará</span></button>
+    <button class="thumb" data-name="Gil" data-pos="Lateral" data-role="Lateral Esquerdo" data-num="16" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/gil.png" alt="Gil" style="--big:0.8"><span>Gil</span></button>
+    <button class="thumb" data-name="C. Paraíba" data-pos="Meio-campo" data-num="17" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/crisparaiba.png" alt="Cris Paraíba"><span>Cris Paraíba</span></button>
+    <button class="thumb" data-name="Breno" data-pos="Lateral" data-role="Lateral Direito" data-num="18" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/breno.png" alt="Breno"><span>Breno</span></button>
+    <button class="thumb" data-name="Jejê" data-pos="Lateral" data-role="Lateral Direito" data-num="19" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/jeje.png" alt="Jejê"><span>Jejê</span></button>
+    <button class="thumb" data-name="Ryhan" data-pos="Meio-campo" data-num="20" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/ryhan.png" alt="Ryhan"><span>Ryhan</span></button>
+    <button class="thumb" style="--zoom:1.35;--y:-20%" data-name="Cassiano" data-pos="Atacantes" data-role="Meia Atacante" data-num="21" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/cassiano.png" alt="Cassiano" style="--big:1.5"><span>Cassiano</span></button>    
+    <button class="thumb" data-name="Leonardo" data-pos="Zagueiro" data-num="22" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/leolateral.png" alt="Leonardo"><span>Leonardo</span></button>
+    <button class="thumb" data-name="Morello" data-pos="Zagueiro" data-num="23" data-h="1,--" data-age="--" data-city="Cidade - Estado"><img src="img/jogadores/morello.png" alt="Morello"><span>Morello</span></button>
+
+  </div> 
+</section>
+
+<!-- TÍTULOS -->
+<section id="titulos" class="trophies">
+  <div class="tr-left">
+    <p class="eyebrow">Sala de troféus</p>
+    <h2>Campeão<br><em>de tudo</em></h2>
+    <div class="trophy" id="trophy" title="Clique para ver o próximo troféu"> 
+      <img class="on" src="img/trofeus/trofeusulamericana.png" alt="Troféu Sul-Americano de Campeões">
+      <img src="img/trofeus/trofeubrasileiro.png" alt="Troféu do Campeonato Brasileiro">
+      <img src="img/trofeus/torfeucopadobrasil.png" alt="Troféu da Copa do Brasil">
+      <img src="img/trofeus/trofeulibertadores.png" alt="Troféu da Libertadores">
+      <img src="img/trofeus/trofeumercosul.png" alt="Troféu da Copa Mercosul">
+    </div>
+    <p class="tr-label" id="trLabel">Sul-Americano de Campeões</p>
+  </div>
+  <ul class="tr-list" id="trList">
+    <li class="on" tabindex="0"><b>1</b><div><strong>Taça Agricultor A</strong><small>2023</small><p>--</p></div></li>
+    <li tabindex="0"><b>1</b><div><strong>Taça Agricultor B</strong><small>2023</small><p>--</p></div></li>
+    <li tabindex="0"><b>1</b><div><strong>Copão</strong><small>2019</small><p>--</p></div></li>
+    <li tabindex="0"><b>1</b><div><strong>Terceirona</strong><small>2024</small><p>--</p></div></li>
+  </ul>
+</section>
+
+<!-- TORCEDOR -->
+<section id="torcedor" class="cta">
+  <img class="cta-img" src="img/final.png" alt="" loading="lazy">
+  <h2>
+  Seja
+  <em>Fiel</em>
+  Torcedor
+</h2>
+  <ul><li>Acompanhe o time em todos os jogos</li><li>Fique por dentro de todas as notícias</li></ul>
+</section>
+</main>
+
+<!-- MODAL DE NOTÍCIA -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" id="modalX" aria-label="Fechar">×</button>
+    <img class="modal-img" id="mImg" src="" alt="">
+    <div class="modal-body"><span class="tag" id="mTag"></span><h3 id="mTitle"></h3><small id="mMeta"></small><p id="mText"></p></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
